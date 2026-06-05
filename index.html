@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOP.FH</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href ="images/Vector.svg" type="image/x-icon">
+</head>
+<body>
+<header>
+    <div class="логотип">SHOP.FH</div>
+
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="cart.html">Каталог</a>
+        <a href="cart.html" class="cart-link">
+        <a href="cart.html">Корзина</a>
+        <a href="login.html">Вход</a>
+        <a href="register.html">Регистрация</a>
+    </nav>
+</header>
+<section class="баннер">
+    <div class="баннер-контент">
+        <h1>Новая коллекция одежды 2026</h1>
+        <p>Стильные вещи для мужчин и женщин</p>
+        <a href="#catalog">
+    <button>Перейти в каталог</button>
+</a>
+    </div>
+</section>
+<section class="каталог" id ="catalog">
+    <h2>Популярные товары</h2>
+
+    <div class="товары">
+
+        <div class="карточка">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600" alt="">
+            <h3>Белая футболка</h3>
+            <p>8 990 ₸</p>
+            <button onclick="addToCart('Белая футболка', 8990,  'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600'
+    )">
+    Купить
+</button>
+        
+        </div>
+
+        <div class="карточка">
+            <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=600" alt="">
+            <h3>Черное худи</h3>
+            <p>14 990 ₸</p>
+            <button onclick="addToCart('Черное худи', 14990, 'https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=600')">
+    Купить
+</button>
+            
+        </div>
+        <div class="карточка">
+    <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600" alt="">
+    <h3>Джинсы</h3>
+    <p>18 990 ₸</p>
+    <button onclick="addToCart('Джинсы', 18990, 'https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600')">Купить</button>
+</div>
+
+<div class="карточка">
+    <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600" alt="">
+    <h3>Куртка</h3>
+    <p>24 990 ₸</p>
+    <button onclick="addToCart('Куртка', 24990, 'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600')">Купить</button>
+</div>
+        
+        </div>
+
+    </div>
+</section>
+
+<section class="почему-мы">
+
+    <div class="почему-мы-картинка">
+    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=1200" alt="Винтажная одежда">
+</div>
+
+    <div class="почему-мы-текст">
+
+        <h2>Почему выбирают нас?</h2>
+
+        <div class="преимущество">
+            <h3>✨ Современный стиль</h3>
+            <p>
+                Мы следим за модными тенденциями и регулярно обновляем коллекции.
+            </p>
+        </div>
+
+        <div class="преимущество">
+            <h3>🧵 Качественные материалы</h3>
+            <p>
+                Используем только проверенные ткани для комфорта и долговечности.
+            </p>
+        </div>
+
+        <div class="преимущество">
+            <h3>🚚 Быстрая доставка</h3>
+            <p>
+                Доставляем заказы по всему Казахстану в кратчайшие сроки.
+            </p>
+        </div>
+
+        <div class="преимущество">
+            <h3>💳 Удобная оплата</h3>
+            <p>
+                Несколько способов оплаты для вашего удобства.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="преимущества">
+
+    <div class="преимущество">
+        <h3>🚚 Быстрая доставка</h3>
+        <p>По всему Казахстану</p>
+    </div>
+
+    <div class="преимущество">
+        <h3>💳 Удобная оплата</h3>
+        <p>Карта или наличные</p>
+    </div>
+
+    <div class="преимущество">
+        <h3>🔄 Возврат товара</h3>
+        <p>В течение 14 дней</p>
+    </div>
+
+</section>
+<footer>
+
+    <div class="подвал">
+
+        <div>
+            <h3>SHOP.FH</h3>
+            <p>Стильная одежда для мужчин и женщин.</p>
+        </div>
+
+        <div>
+            <h3>Покупателям</h3>
+            <p>Доставка</p>
+            <p>Оплата</p>
+            <p>Возврат товара</p>
+        </div>
+
+        <div>
+            <h3>Контакты</h3>
+            <p>+7 (747) 580-36-32</p>
+            <p>info@shop.fh</p>
+        </div>
+
+    </div>
+
+    <div class="копирайт">
+        © 2026 SHOP.FH. Все права защищены.
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

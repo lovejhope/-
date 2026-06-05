@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>Корзина</title>
+<link rel="stylesheet" href="style.css">
+<link rel="shortcut icon" href ="images/Vector.svg" type="image/x-icon">
+</head>
+<body onload="loadCart()">
+
+<header>
+    <div class="логотип">SHOP.FH</div>
+</header>
+
+<section class="корзина">
+
+    <h1>Корзина</h1>
+
+    <div id="cart-items"></div>
+
+    <div class="order-summary">
+
+        <h2 id="total">Итого: 0 ₸</h2>
+
+        <button onclick="openOrderForm()" class="order-btn">
+            Оформить заказ
+        </button>
+
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+
+<div id="order-modal" class="modal">
+
+    <div class="modal-content">
+
+        <h2>Оформление заказа</h2>
+
+        <input type="text" id="order-name" placeholder="Ваше имя">
+        <input type="text" id="order-phone" placeholder="Телефон">
+        <input type="text" id="order-address" placeholder="Адрес доставки">
+
+        <button onclick="submitOrder()">Подтвердить заказ</button>
+
+        <button onclick="closeOrderForm()" class="close-btn">
+            Закрыть
+        </button>
+
+    </div>
+
+</div>
+
+</body>
+</html>
